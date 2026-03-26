@@ -9,7 +9,7 @@ python = "^3.13"
 pyTelegramBotAPI = "^4.30.0"
 Flask = "^3.0.0"
 gunicorn = "^23.0.0"
-requests = "^2.32.0"
+requests = "^2.33.0"
 Flask-Script = "^2.0.6"
 nltk = "^3.9.0"
 
